@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Survey Form</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background: linear-gradient(to right, #dfe9f3, #ffffff);
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    input[type="checkbox"] {
+      width: auto;
+      margin-right: 8px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #0066cc;
+      border: none;
+      color: white;
+      font-size: 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #004d99;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>College Survey Form</h2>
+
+  <form>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="year">Year of Study</label>
+    <select id="year" name="year" required>
+      <option value="">Select Year</option>
+      <option value="first">First Year</option>
+      <option value="second">Second Year</option>
+      <option value="third">Third Year</option>
+      <option value="fourth">Fourth Year</option>
+    </select>
+
+    <label for="experience">How is your college experience?</label>
+    <textarea id="experience" name="experience" rows="4" placeholder="Write your experience here..."></textarea>
+
+    <label for="recommend">Would you recommend this college?</label>
+    <select id="recommend" name="recommend" required>
+      <option value="">Select</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+    </select>
+
+    <div style="text-align: left;">
+      <input type="checkbox" id="consent" name="consent" required>
+      <label for="consent">I agree to submit this feedback</label>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>

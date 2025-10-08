@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Pricing Cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .pricing-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1;
+      max-width: 300px;
+      background: white;
+      border-radius: 10px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+    }
+
+    .price {
+      font-size: 22px;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+
+    .personal { color: #007bff; }    /* Blue */
+    .business { color: #28a745; }    /* Green */
+    .enterprise { color: #ff6600; }  /* Orange */
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .personal-btn { background: #007bff; }
+    .personal-btn:hover { background: #0056b3; }
+
+    .business-btn { background: #28a745; }
+    .business-btn:hover { background: #1e7e34; }
+
+    .enterprise-btn { background: #ff6600; }
+    .enterprise-btn:hover { background: #cc5200; }
+
+  </style>
+</head>
+<body>
+
+  <h1>Pricing Plans</h1>
+
+  <div class="pricing-container">
+    
+    <div class="card">
+      <h2>Personal</h2>
+      <p>We Think Ahead</p>
+      <p class="price personal">$29 <span>/month</span></p>
+      <p>Mobile-Optimized</p>
+      <p>Free Custom Domain</p>
+      <p>Best Web Hosting</p>
+      <p>Outstanding Support Team</p>
+      <p>Our Happy Customers</p>
+      <br>
+      <button class="personal-btn">READ MORE</button>
+    </div>
+
+    <div class="card">
+      <h2>Business</h2>
+      <p>Special Offer</p>
+      <p class="price business">$38 <span>/month</span></p>
+      <p>Mobile-Optimized</p>
+      <p>Free Custom Domain</p>
+      <p>Best Web Hosting</p>
+      <p>Outstanding Support Team</p>
+      <p>Our Happy Customers</p>
+      <br>
+      <button class="business-btn">READ MORE</button>
+    </div>
+
+    <div class="card">
+      <h2>Enterprise</h2>
+      <p>Our Best Solution</p>
+      <p class="price enterprise">$75 <span>/month</span></p>
+      <p>Mobile-Optimized</p>
+      <p>Free Custom Domain</p>
+      <p>Best Web Hosting</p>
+      <p>Outstanding Support Team</p>
+      <p>Our Happy Customers</p>
+      <br>
+      <button class="enterprise-btn">READ MORE</button>
+    </div>
+
+  </div>
+
+</body>
+</html>

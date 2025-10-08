@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Feedback Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 12px;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    input[type="submit"] {
+      background: #27ae60;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      width: 100%;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    input[type="submit"]:hover {
+      background: #1f8a4d;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Customer Feedback Form</h2>
+
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label>How satisfied are you with our service?</label>
+    <input type="radio" name="satisfaction" value="Excellent"> Excellent
+    <input type="radio" name="satisfaction" value="Good"> Good
+    <input type="radio" name="satisfaction" value="Average"> Average
+    <input type="radio" name="satisfaction" value="Poor"> Poor
+
+    <label for="product">Which product/service did you use?</label>
+    <select id="product" name="product">
+      <option>Website</option>
+      <option>Mobile App</option>
+      <option>Customer Support</option>
+      <option>Delivery Service</option>
+    </select>
+
+    <label>Areas to Improve:</label>
+    <input type="checkbox" name="improve" value="Quality"> Quality
+    <input type="checkbox" name="improve" value="Support"> Support
+    <input type="checkbox" name="improve" value="Speed"> Speed
+    <input type="checkbox" name="improve" value="Pricing"> Pricing
+
+    <label for="comments">Additional Comments:</label>
+    <textarea id="comments" name="comments" rows="4" placeholder="Write your feedback here..."></textarea>
+
+    <input type="submit" value="Submit Feedback">
+  </form>
+
+</body>
+</html>
